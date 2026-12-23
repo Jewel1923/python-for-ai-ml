@@ -8,7 +8,7 @@ Everything I learned to go from **Python basics to data analysis and visualizati
 
 ## Modules
 
-| # | Module | What you'll find | Notebook |
+| # | Module | What you'll find | Notebooks & notes |
 |---|---|---|---|
 | 01 | [Python Basics Recap](01-python-basics-recap/) | Variables, input, conditionals, loops, lists, dictionaries, with small ML examples (PyTorch, KNN) | [python basics recap](01-python-basics-recap/python_basics_recap.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Jewel1923/python-for-ai-ml/blob/main/01-python-basics-recap/python_basics_recap.ipynb) |
 | 02 | [Variables, Input & Operators](02-variables-input-operators/) | Data types, `input()`, type conversion, arithmetic, comparison and logical operators, precedence | [variables input operators](02-variables-input-operators/variables_input_operators.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Jewel1923/python-for-ai-ml/blob/main/02-variables-input-operators/variables_input_operators.ipynb) |
@@ -23,7 +23,7 @@ Everything I learned to go from **Python basics to data analysis and visualizati
 | 11 | [NumPy Operations](11-numpy-operations/) | Reshape, concatenate, split, vectorized math, sorting, searching, statistics, linear algebra | [numpy operations](11-numpy-operations/numpy_operations.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Jewel1923/python-for-ai-ml/blob/main/11-numpy-operations/numpy_operations.ipynb) |
 | 12 | [Pandas Basics](12-pandas-basics/) | Loading CSV/Excel/Parquet/JSON, `loc`/`iloc`, editing, iterating, sorting, filtering | [pandas basics](12-pandas-basics/pandas_basics.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Jewel1923/python-for-ai-ml/blob/main/12-pandas-basics/pandas_basics.ipynb) |
 | 13 | *(not in the course)* | — | — |
-| 14 | [Pandas Data Cleaning & Analysis](14-pandas-data-cleaning-and-analysis/) | Regex filters, new columns, duplicates, missing values, `apply`, datetime, `groupby` | [pandas data cleaning and analysis](14-pandas-data-cleaning-and-analysis/pandas_data_cleaning_and_analysis.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Jewel1923/python-for-ai-ml/blob/main/14-pandas-data-cleaning-and-analysis/pandas_data_cleaning_and_analysis.ipynb) |
+| 14 | [Pandas Data Cleaning & Analysis](14-pandas-data-cleaning-and-analysis/) | Regex filters, new columns, duplicates, missing values, `apply`, datetime, `groupby` | [pandas data cleaning and analysis](14-pandas-data-cleaning-and-analysis/pandas_data_cleaning_and_analysis.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Jewel1923/python-for-ai-ml/blob/main/14-pandas-data-cleaning-and-analysis/pandas_data_cleaning_and_analysis.ipynb)<br>📝 [Practice problems](14-pandas-data-cleaning-and-analysis/practice_problems.md) |
 | 15 | [Data Visualization with Matplotlib](15-data-visualization-matplotlib/) | Line, scatter, histogram, bar and pie charts | [data visualization matplotlib](15-data-visualization-matplotlib/data_visualization_matplotlib.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Jewel1923/python-for-ai-ml/blob/main/15-data-visualization-matplotlib/data_visualization_matplotlib.ipynb) |
 | 16 | [Visualization with Seaborn & Plotly](16-visualization-seaborn-plotly/) | Relational, distribution, categorical, regression, pair and joint plots; interactive Plotly charts | [visualization seaborn plotly](16-visualization-seaborn-plotly/visualization_seaborn_plotly.ipynb) [![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Jewel1923/python-for-ai-ml/blob/main/16-visualization-seaborn-plotly/visualization_seaborn_plotly.ipynb) |
 
@@ -46,6 +46,6 @@ Everything I learned to go from **Python basics to data analysis and visualizati
 
 ## About
 
-My notebooks from learning AI/ML. I typed and ran every line myself, then organized the work by topic, with section headings and comments explaining the key steps. Some comments are in Banglish (Bangla written in English letters); English translations are added above them.
+My practice notebooks and notes from the **AI/ML (Batch 3)** course by [Phitron](https://phitron.io). I typed and ran every line myself while learning, then organized the work by topic, with section headings and comments explaining the key steps. Lecture slides are summarized in my own words as 📝 notes next to the matching module. Some comments are in Banglish (Bangla written in English letters); English translations are added above them.
 
 **Author:** [Nazmul Hasan Jewel](https://github.com/Jewel1923) · [LinkedIn](https://www.linkedin.com/in/nazmul-hasan-jewel/)
