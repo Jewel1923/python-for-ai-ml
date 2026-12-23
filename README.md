@@ -46,6 +46,6 @@ Everything I learned to go from **Python basics to data analysis and visualizati
 
 ## About
 
-My notebooks from the **AI/ML (Batch 3)** course by [Phitron](https://phitron.io). I typed and ran every line while learning, then organized the work by topic, with section headings and comments explaining the key steps. Some comments are in Banglish (Bangla written in English letters); English translations are added above them.
+My notebooks from learning AI/ML. I typed and ran every line myself, then organized the work by topic, with section headings and comments explaining the key steps. Some comments are in Banglish (Bangla written in English letters); English translations are added above them.
 
 **Author:** [Nazmul Hasan Jewel](https://github.com/Jewel1923) · [LinkedIn](https://www.linkedin.com/in/nazmul-hasan-jewel/)
